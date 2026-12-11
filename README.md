@@ -1,4 +1,6 @@
-## Hi there 👋
+## Meshery
+I earned this badge while getting started with the Meshery community.
+<img width="263" height="230" alt="image" src="https://github.com/user-attachments/assets/3406055f-1dc6-4102-a86a-21ef09ef2e92" />
 
 <!--
 **nazir583/NAZIR583** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
